@@ -18,7 +18,7 @@ const Card = (props) => {
         </div>
 
         <div className='text-center mt-7'>
-            <h1 className='text-2xl font-bold capitalize'>{review.name}</h1>
+            <h1 className='text-2xl font-bold capitalize '>{review.name}</h1>
         </div>
 
         <div className='text-center mt-7'>
@@ -29,7 +29,7 @@ const Card = (props) => {
         <FaQuoteLeft />
         </div>
 
-        <div className='text-slate-500 text-center mt-4 w-[500px]'>
+        <div className='text-slate-500 text-center mt-4 w-[600px]'>
 
             <p>{review.text}</p>
         </div>

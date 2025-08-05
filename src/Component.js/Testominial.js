@@ -40,7 +40,7 @@ const Testominial = (props) => {
   
     // console.log(reviews[0]);
   return (
-    <div className='bg-white w-[85vw] md:w-[700px] flex flex-col justify-center items-center 
+    <div className='bg-white w-[45vw] h-[75vh]  flex flex-col justify-center items-center 
      transition-all duration-200 mt-10 p-10  hover:shadow-xl'>
        <Card review = {reviews[index]}/>
        <div>
